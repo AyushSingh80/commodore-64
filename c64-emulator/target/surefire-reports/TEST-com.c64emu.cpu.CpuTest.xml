@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.c64emu.cpu.CpuTest" time="0.099" tests="26" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="20"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\KIIT0001\Desktop\Mini Project\c64-emulator\target\test-classes;C:\Users\KIIT0001\Desktop\Mini Project\c64-emulator\target\classes;C:\Users\KIIT0001\.m2\repository\org\openjfx\javafx-controls\17.0.2\javafx-controls-17.0.2.jar;C:\Users\KIIT0001\.m2\repository\org\openjfx\javafx-controls\17.0.2\javafx-controls-17.0.2-win.jar;C:\Users\KIIT0001\.m2\repository\org\openjfx\javafx-graphics\17.0.2\javafx-graphics-17.0.2.jar;C:\Users\KIIT0001\.m2\repository\org\openjfx\javafx-graphics\17.0.2\javafx-graphics-17.0.2-win.jar;C:\Users\KIIT0001\.m2\repository\org\openjfx\javafx-base\17.0.2\javafx-base-17.0.2.jar;C:\Users\KIIT0001\.m2\repository\org\openjfx\javafx-base\17.0.2\javafx-base-17.0.2-win.jar;C:\Users\KIIT0001\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.8.2\junit-jupiter-api-5.8.2.jar;C:\Users\KIIT0001\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\KIIT0001\.m2\repository\org\junit\platform\junit-platform-commons\1.8.2\junit-platform-commons-1.8.2.jar;C:\Users\KIIT0001\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\KIIT0001\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.8.2\junit-jupiter-engine-5.8.2.jar;C:\Users\KIIT0001\.m2\repository\org\junit\platform\junit-platform-engine\1.8.2\junit-platform-engine-1.8.2.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="20"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-20\bin"/>
+    <property name="sun.java.command" value="C:\Users\KIIT0001\AppData\Local\Temp\surefire228153377742372807\surefirebooter-20260308203947634_3.jar C:\Users\KIIT0001\AppData\Local\Temp\surefire228153377742372807 2026-03-08T20-39-47_049-jvmRun1 surefire-20260308203947634_1tmp surefire_0-20260308203947634_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\KIIT0001\Desktop\Mini Project\c64-emulator\target\test-classes;C:\Users\KIIT0001\Desktop\Mini Project\c64-emulator\target\classes;C:\Users\KIIT0001\.m2\repository\org\openjfx\javafx-controls\17.0.2\javafx-controls-17.0.2.jar;C:\Users\KIIT0001\.m2\repository\org\openjfx\javafx-controls\17.0.2\javafx-controls-17.0.2-win.jar;C:\Users\KIIT0001\.m2\repository\org\openjfx\javafx-graphics\17.0.2\javafx-graphics-17.0.2.jar;C:\Users\KIIT0001\.m2\repository\org\openjfx\javafx-graphics\17.0.2\javafx-graphics-17.0.2-win.jar;C:\Users\KIIT0001\.m2\repository\org\openjfx\javafx-base\17.0.2\javafx-base-17.0.2.jar;C:\Users\KIIT0001\.m2\repository\org\openjfx\javafx-base\17.0.2\javafx-base-17.0.2-win.jar;C:\Users\KIIT0001\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.8.2\junit-jupiter-api-5.8.2.jar;C:\Users\KIIT0001\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\KIIT0001\.m2\repository\org\junit\platform\junit-platform-commons\1.8.2\junit-platform-commons-1.8.2.jar;C:\Users\KIIT0001\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\KIIT0001\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.8.2\junit-jupiter-engine-5.8.2.jar;C:\Users\KIIT0001\.m2\repository\org\junit\platform\junit-platform-engine\1.8.2\junit-platform-engine-1.8.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\KIIT0001"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2023-04-18"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-20"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\KIIT0001\Desktop\Mini Project\c64-emulator"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\KIIT0001\AppData\Local\Temp\surefire228153377742372807\surefirebooter-20260308203947634_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="20.0.1+9-29"/>
+    <property name="user.name" value="KIIT0001"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\KIIT0001\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\KIIT0001\AppData\Local\Temp\"/>
+    <property name="java.version" value="20.0.1"/>
+    <property name="user.dir" value="C:\Users\KIIT0001\Desktop\Mini Project\c64-emulator"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-20\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\tools\apache-maven-3.9.6\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\KIIT0001\bin;C:\Python313\Scripts;C:\Program Files\Google\Chrome\Application;C:\Python313\Scripts;C:\Python313;C:\Program Files (x86)\VMware\VMware Workstation\bin;C:\Users\KIIT0001\AppData\Local\Programs\Python\Python312\Scripts;C:\Users\KIIT0001\AppData\Local\Programs\Python\Python312;C:\oraclexe\app\oracle\product\11.2.0\server\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\dotnet;C:\MinGW\bin;C:\Program Files\MongoDB\Server\7.0\bin;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\KIIT0001\AppData\Local\Pub\Cache\bin;C:\Program Files\nodejs;C:\Program Files\Go\bin;C:\Program Files\Docker\Docker\resources\bin;C:\poppler\poppler-25.12.0\Library\bin;C:\Users\KIIT0001\.local\bin;C:\Users\KIIT0001\AppData\Local\pnpm;C:\Users\KIIT0001\.cargo\bin;C:\Users\KIIT0001\AppData\Local\Microsoft\WindowsApps;C:\Users\KIIT0001\AppData\Local\Microsoft\WinGet\Packages\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Program Files\mongosh;C:\Users\KIIT0001\Documents\FLUTTER\flutter_windows_3.24.1-stable\flutter\bin;C:\Users\KIIT0001\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\KIIT0001\AppData\Local\Android\Sdk\platform-tools;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2024.3\bin;C:\Program Files\Java\jdk-20\bin;C:\Users\KIIT0001\AppData\Local\Muse Hub\lib;C:\Program Files\PostgreSQL\17\bin;C:\Users\KIIT0001\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\KIIT0001\AppData\Local\Pub\Cache\bin;C:\Users\KIIT0001\AppData\Roaming\npm;C:\Users\KIIT0001\go\bin;C:\Users\KIIT0001\AppData\Local\Programs\Ollama;C:\Program Files\JetBrains\IntelliJ IDEA 2025.3\bin;C:\Program Files\JetBrains\PyCharm 2025.3\bin;C:\Users\KIIT0001\AppData\Local\Programs\Warp\bin;C:\Users\KIIT0001\AppData\Local\Programs\Kiro\bin;C:\Users\KIIT0001\AppData\Local\Programs\Antigravity\bin;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="20.0.1+9-29"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="64.0"/>
+  </properties>
+  <testcase name="testLdaNegativeFlag" classname="com.c64emu.cpu.CpuTest" time="0.031"/>
+  <testcase name="testAbsoluteX" classname="com.c64emu.cpu.CpuTest" time="0.002"/>
+  <testcase name="testLogicOps" classname="com.c64emu.cpu.CpuTest" time="0.001"/>
+  <testcase name="testAdc" classname="com.c64emu.cpu.CpuTest" time="0.001"/>
+  <testcase name="testBit" classname="com.c64emu.cpu.CpuTest" time="0"/>
+  <testcase name="testBne" classname="com.c64emu.cpu.CpuTest" time="0.001"/>
+  <testcase name="testCmp" classname="com.c64emu.cpu.CpuTest" time="0"/>
+  <testcase name="testJmp" classname="com.c64emu.cpu.CpuTest" time="0"/>
+  <testcase name="testSbc" classname="com.c64emu.cpu.CpuTest" time="0.007"/>
+  <testcase name="testStack" classname="com.c64emu.cpu.CpuTest" time="0.002"/>
+  <testcase name="testStaZeroPage" classname="com.c64emu.cpu.CpuTest" time="0.001"/>
+  <testcase name="testAdcCarry" classname="com.c64emu.cpu.CpuTest" time="0.001"/>
+  <testcase name="testLdaImmediate" classname="com.c64emu.cpu.CpuTest" time="0"/>
+  <testcase name="testIndirectY" classname="com.c64emu.cpu.CpuTest" time="0"/>
+  <testcase name="testZeroPageX" classname="com.c64emu.cpu.CpuTest" time="0"/>
+  <testcase name="testIncDecMemory" classname="com.c64emu.cpu.CpuTest" time="0"/>
+  <testcase name="testCpuReset" classname="com.c64emu.cpu.CpuTest" time="0.001"/>
+  <testcase name="testRamReadWrite" classname="com.c64emu.cpu.CpuTest" time="0.001"/>
+  <testcase name="testFlagInstructions" classname="com.c64emu.cpu.CpuTest" time="0.001"/>
+  <testcase name="testInxDex" classname="com.c64emu.cpu.CpuTest" time="0.001"/>
+  <testcase name="testJsrRts" classname="com.c64emu.cpu.CpuTest" time="0"/>
+  <testcase name="testLdxLdy" classname="com.c64emu.cpu.CpuTest" time="0"/>
+  <testcase name="testRotate" classname="com.c64emu.cpu.CpuTest" time="0"/>
+  <testcase name="testShifts" classname="com.c64emu.cpu.CpuTest" time="0"/>
+  <testcase name="testTransfers" classname="com.c64emu.cpu.CpuTest" time="0"/>
+  <testcase name="testLdaZeroFlag" classname="com.c64emu.cpu.CpuTest" time="0.001"/>
+</testsuite>
